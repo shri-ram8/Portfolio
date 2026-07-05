@@ -1,0 +1,67 @@
+
+
+Shri Ram M R
+Backend / Full Stack Software Engineer
+6380532255| ramsulochana08@gmail.com
+| linkedin.com/in/shri-ram-m-r| github.com/shri-ram8
+Summary
+Final-year ECE student and backend-focused Software Engineer experienced in building real-time, secure, and scalable
+systems with Java, Spring Boot, Node.js, and PostgreSQL. Proficient in RESTful API design, authentication, distributed
+architectures, and cloud deployment (Render, Railway, Firebase, Supabase).  Strong in data structures and algorithms, with
+150+ problems solved on LeetCode.
+Education
+SSN College of EngineeringSep 2023 – May 2027
+Bachelor of Engineering in Electronics and Communication   —   CGPA: 7.86Chennai, Tamil Nadu
+A.R.L.M Matriculation Higher Secondary SchoolMarch 2023
+Class XII   —   Percentage: 93%Cuddalore, Tamil Nadu
+Experience
+Software Developer Intern – AssistLanaMay 2025 – Jun 2025
+Puducherry, India
+•
+Developed a scalable multi-tenant SaaS platform supporting 50+ concurrent tenants using Node.js, Express.js,
+PostgreSQL, and Docker with RBAC-based access control.
+•
+Implemented RESTful APIs, JWT authentication, audit logging, PostgreSQL indexing, and secure
+organization-scoped workflows — github.com/shri-ram8/multi
+tenantsystem
+Projects
+CipherLink – Secure Messaging Platform2026
+•
+Built a real-time messaging backend using Java, Spring Boot, and Spring WebSocket (STOMP) with JWT-secured
+handshakes and Signal-protocol-inspired end-to-end encryption.
+•
+Developed a Next.js and TypeScript frontend with Zustand state management, WebRTC voice/video calling, and a
+resilient auto-reconnecting STOMP client.
+SmartSlot – AI Powered Smart Parking System2026
+•
+Built scalable REST APIs using ASP.NET Core and PostgreSQL handling 200+ concurrent slot requests with
+real-time parking synchronization and vehicle verification workflows.
+•
+Integrated OCR, ANPR, and OpenStreetMap APIs to support automated parking authentication and live availability
+tracking across 100+ parking slots.
+Data Pilot – AI Powered Analytics Platform2026
+•
+Built AI-powered analytics platform using Flask, PostgreSQL, JWT authentication, and Google Gemini AI processing
+10,000+ queries with OCR-based document ingestion.
+•
+Implemented NLP-driven querying, automated chart generation, response caching reducing latency by 40%, and
+conversational analytics supporting CSV, Excel, PDF, and JSON datasets.
+Technical Skills
+Programming Languages:  Java, C++, Python, JavaScript, TypeScript, SQL
+Data Structures & Algorithms:  Arrays, Strings, Trees, Graphs, Dynamic Programming, Recursion, HLD & LLD –
+150+ problems on LeetCode
+Backend Engineering:  Spring Boot, Spring Security, Spring WebSocket (STOMP), Node.js, Express.js, Flask,
+RESTful APIs, JWT Authentication, WebSockets
+Frontend Development:  React.js, Next.js, TypeScript, HTML5, CSS3, Tailwind CSS, Zustand, Chart.js
+Databases:  PostgreSQL, Supabase, SQL, Relational Database Management Systems (RDBMS)
+Cloud & DevOps:  Docker, Docker Compose, Render, Railway, Firebase, Git, GitHub, CI/CD
+Security & Architecture:  RBAC, AES-256 Encryption, End-to-End Encryption, Refresh Token Rotation, API Rate
+Limiting, Multi-Tenant Architecture
+Developer Tools:  VS Code, IntelliJ IDEA, Visual Studio, Postman, Kaggle Notebooks
+Achievements
+• Zenith Hackathon, SSN CE (2026) – Finalist; built SmartSlot AI Smart Parking System.
+• Innovation Funding Program, SSN CE (2025) – Rs.  30,000 grant for IoT + AI Chicken Health Monitoring System
+using Random Forest & XGBoost.
+• NatWest Code for Purpose Hackathon (2026) – Shortlisted for solution round; built AI-powered conversational
+analytics platform.
+• NIT Trichy Technical Evaluation (2026) – Shortlisted based on scalable multi-tenant SaaS project submission.
